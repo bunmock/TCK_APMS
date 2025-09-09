@@ -1,0 +1,48 @@
+/* src/index.css */
+html, body, #root { height: 100%; }
+body { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* IP 항목 hover 스타일 */
+.ip-item {
+  color: #666;              /* 기본 회색 */
+  font-size: 15px;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+}
+.ip-item:hover {
+  color: #000;              /* hover: 검정 + 밑줄 */
+  text-decoration: underline;
+}
+
+/* 다크패널 로그박스 스크롤 심플하게 */
+.logBox::-webkit-scrollbar {
+  width: 6px;              /* 얇은 스크롤바 */
+}
+
+.logBox::-webkit-scrollbar-track {
+  background: #3D3D3D;     /* 배경과 일체감 */
+}
+
+.logBox::-webkit-scrollbar-thumb {
+  background-color: #555;  /* 스크롤 핸들 */
+  border-radius: 3px;
+}
+
+.logBox::-webkit-scrollbar-thumb:hover {
+  background-color: #777;  /* hover 시 조금 밝게 */
+}
+
+.logBox::-webkit-scrollbar { width: 6px; }
+.logBox::-webkit-scrollbar-track { background: #3D3D3D; }
+.logBox::-webkit-scrollbar-thumb { background: #555; border-radius: 3px; }
+.logBox::-webkit-scrollbar-thumb:hover { background: #777; }
+
+.log.info  { color: #E0E0E0; }  /* 기본 회색 */
+.log.warn  { color: #FFB74D; }  /* 경고: 주황 */
+.log.error { color: #EF5350; }  /* 에러: 빨강 */
+
+.logBox {
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+}
